@@ -82,6 +82,8 @@ export const Route = createRootRouteWithContext<Record<string, never>>()({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { name: "author", content: "Vidotti Contabilidade" },
+      // Crédito interno de quem desenvolveu o site
+      { name: "designer", content: "Thomas Eduardo, thomaseduardo.com.br" },
       { name: "theme-color", content: "#0D1126" },
       ...(googleSiteVerification
         ? [{ name: "google-site-verification", content: googleSiteVerification }]

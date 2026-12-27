@@ -14,3 +14,7 @@ Hospedagem: Vercel
 
 /* FOCO */
 Abertura de CNPJ, desenquadramento MEI, troca de contador, planejamento tributário e assessoria contábil.
+
+/* DESENVOLVIMENTO */
+Desenvolvimento e design: Thomas Eduardo
+Site: https://www.thomaseduardo.com.br
